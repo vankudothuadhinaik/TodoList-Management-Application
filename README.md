@@ -16,6 +16,8 @@
 
 A lightweight frontend application for managing everyday tasks. The project focuses on predictable UI state, input validation, accessible controls, browser-local persistence, and responsive layouts.
 
+![Todo List task lifecycle and validated browser-local persistence](docs/task-state-flow.svg)
+
 ## Features
 
 - Create tasks with whitespace trimming and a 200-character input limit.
@@ -68,6 +70,8 @@ npm run build
 ```
 
 GitHub Actions runs the test suite and production build on pushes and pull requests. The workflow is the repeatable CI check for changes to this project.
+
+The current [passing CI run](https://github.com/vankudothuadhinaik/TodoList-Management-Application/actions/runs/41742251078) verifies task creation and trimming, completion and filtering, deletion, local-storage restore, and rejection of malformed saved values, then builds the production bundle.
 
 ## Design notes
 
