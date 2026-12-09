@@ -71,7 +71,7 @@ npm run build
 
 GitHub Actions runs the test suite and production build on pushes and pull requests. The workflow is the repeatable CI check for changes to this project.
 
-The current [passing CI run](https://github.com/vankudothuadhinaik/TodoList-Management-Application/actions/runs/41742251078) verifies task creation and trimming, completion and filtering, deletion, local-storage restore, and rejection of malformed saved values, then builds the production bundle.
+The latest recorded [passing CI run (2026-12-07)](https://github.com/vankudothuadhinaik/TodoList-Management-Application/actions/runs/47817442976) verifies task creation and trimming, completion and filtering, deletion, local-storage restore, and rejection of malformed saved values, then builds the production bundle.
 
 ## Design notes
 
