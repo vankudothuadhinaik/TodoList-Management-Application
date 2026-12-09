@@ -1,10 +1,10 @@
 <div align="center">
 
-# Todo List Management Application
+# React Task Manager
 
 **A responsive, accessible task manager built with React.**
 
-[![CI](https://github.com/vankudothuadhinaik/TodoList-Management-Application/actions/workflows/ci.yml/badge.svg)](https://github.com/vankudothuadhinaik/TodoList-Management-Application/actions/workflows/ci.yml)
+[![CI](https://github.com/vankudothuadhinaik/react-task-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/vankudothuadhinaik/react-task-manager/actions/workflows/ci.yml)
 
 [Features](#features) · [Tech stack](#tech-stack) · [Run locally](#run-locally) · [Testing](#testing) · [Scope](#scope-and-limitations)
 
@@ -51,8 +51,8 @@ A lightweight frontend application for managing everyday tasks. The project focu
 **Requirements:** Node.js and npm.
 
 ```bash
-git clone https://github.com/vankudothuadhinaik/TodoList-Management-Application.git
-cd TodoList-Management-Application
+git clone https://github.com/vankudothuadhinaik/react-task-manager.git
+cd react-task-manager
 npm ci
 npm start
 ```
@@ -75,7 +75,7 @@ npm run build
 
 GitHub Actions runs the test suite and production build on pushes and pull requests. The workflow is the repeatable CI check for changes to this project.
 
-The latest recorded [passing CI run (2026-12-07)](https://github.com/vankudothuadhinaik/TodoList-Management-Application/actions/runs/47817442976) verifies task creation and trimming, completion and filtering, deletion, local-storage restore, and rejection of malformed saved values, then builds the production bundle.
+The latest recorded [passing CI run (2026-12-07)](https://github.com/vankudothuadhinaik/react-task-manager/actions/runs/47817442976) verifies task creation and trimming, completion and filtering, deletion, local-storage restore, and rejection of malformed saved values, then builds the production bundle.
 
 ## Design notes
 
