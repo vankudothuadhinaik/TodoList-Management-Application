@@ -18,6 +18,10 @@ A lightweight frontend application for managing everyday tasks. The project focu
 
 ![Todo List task lifecycle and validated browser-local persistence](docs/task-state-flow.svg)
 
+### Application screenshot
+
+![Todo List application showing the task input, filters, counts, and empty state](docs/todo-app-screenshot.png)
+
 ## Features
 
 - Create tasks with whitespace trimming and a 200-character input limit.
